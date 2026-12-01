@@ -1,0 +1,316 @@
+name	node_type	degree	Plot_class	Plot_class2	Primary_label	label_source	Gene_name	Description	Plot_name
+Diverse US Lineage 2.5	Clade	176	Clade	Clade	Clade	Clade	Diverse US Lineage 2.5	Clade node	Diverse US Lineage 2.5
+Diverse US Lineage 3	Clade	162	Clade	Clade	Clade	Clade	Diverse US Lineage 3	Clade node	Diverse US Lineage 3
+El Tor sister	Clade	189	Clade	Clade	Clade	Clade	El Tor sister	Clade node	El Tor sister
+Haiti HC-2 Lineage	Clade	212	Clade	Clade	Clade	Clade	Haiti HC-2 Lineage	Clade node	Haiti HC-2 Lineage
+O141 Gulf Coast 2	Clade	221	Clade	Clade	Clade	Clade	O141 Gulf Coast 2	Clade node	O141 Gulf Coast 2
+Recombinogenic US Lineage 5.1 (ELA-2) (O1 CTX-)	Clade	163	Clade	Clade	Clade	Clade	Recombinogenic US Lineage 5.1 (ELA-2) (O1 CTX-)	Clade node	Recombinogenic US Lineage 5.1 (ELA-2) (O1 CTX-)
+Recombinogenic US Lineage 6 (novel 36)	Clade	152	Clade	Clade	Clade	Clade	Recombinogenic US Lineage 6 (novel 36)	Clade node	Recombinogenic US Lineage 6 (novel 36)
+US Lineage 10	Clade	206	Clade	Clade	Clade	Clade	US Lineage 10	Clade node	US Lineage 10
+US Lineage 11	Clade	188	Clade	Clade	Clade	Clade	US Lineage 11	Clade node	US Lineage 11
+US Lineage 12.2	Clade	258	Clade	Clade	Clade	Clade	US Lineage 12.2	Clade node	US Lineage 12.2
+US Lineage 13 (CAD-4)	Clade	183	Clade	Clade	Clade	Clade	US Lineage 13 (CAD-4)	Clade node	US Lineage 13 (CAD-4)
+US Lineage 14 (ST680)	Clade	207	Clade	Clade	Clade	Clade	US Lineage 14 (ST680)	Clade node	US Lineage 14 (ST680)
+US Lineage 7	Clade	206	Clade	Clade	Clade	Clade	US Lineage 7	Clade node	US Lineage 7
+US Lineage 8	Clade	183	Clade	Clade	Clade	Clade	US Lineage 8	Clade node	US Lineage 8
+US Lineage 9 (novel 91)	Clade	273	Clade	Clade	Clade	Clade	US Lineage 9 (novel 91)	Clade node	US Lineage 9 (novel 91)
+aNKYR	Gene	1	Information Storage and Processing	Information Storage and Processing	J	Eggnog	aNKYR	Formyl transferase	aNKYR
+acfA	Gene	1	Virulence	Virulence	Virulence: Others	VFDB	acfA	Play a role in chemotaxis, thereby assisting in intestinal colonization	acfA
+acfB	Gene	2	Virulence	Virulence	Virulence: Others	VFDB	acfB	Play a role in chemotaxis, thereby assisting in intestinal colonization	acfB
+acfC	Gene	2	Virulence	Virulence	Virulence: Others	VFDB	acfC	Play a role in chemotaxis, thereby assisting in intestinal colonization	acfC
+acfD	Gene	2	Virulence	Virulence	Virulence: Others	VFDB	acfD	Play a role in chemotaxis, thereby assisting in intestinal colonization	acfD
+aldA	Gene	2	Metabolism	Metabolism	C	Eggnog	aldA	Involved in the biosynthesis of the osmoprotectant glycine betaine. Catalyzes the reversible oxidation of betaine aldehyde to the corresponding acid	aldA
+btuB	Gene	1	Metabolism	Metabolism	H	Eggnog	btuB	Involved in the active translocation of vitamin B12 (cyanocobalamin) across the outer membrane to the periplasmic space. It derives its energy for transport by interacting with the trans-periplasmic membrane protein TonB	btuB
+cas1	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	cas1	CRISPR (clustered regularly interspaced short palindromic repeat), is an adaptive immune system that provides protection against mobile genetic elements (viruses, transposable elements and conjugative plasmids). CRISPR clusters contain spacers, sequences complementary to antecedent mobile elements, and target invading nucleic acids. CRISPR clusters are transcribed and processed into CRISPR RNA (crRNA). Acts as a dsDNA endonuclease. Involved in the integration of spacer DNA into the CRISPR cassette	cas1
+cas2	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	cas2	CRISPR (clustered regularly interspaced short palindromic repeat), is an adaptive immune system that provides protection against mobile genetic elements (viruses, transposable elements and conjugative plasmids). CRISPR clusters contain sequences complementary to antecedent mobile elements and target invading nucleic acids. CRISPR clusters are transcribed and processed into CRISPR RNA (crRNA). Functions as a ssRNA-specific endoribonuclease. Involved in the integration of spacer DNA into the CRISPR cassette	cas2
+catB9	Gene	1	Metabolism	Metabolism	S	Eggnog	catB9	COG0110 Acetyltransferase (isoleucine patch superfamily)	catB9
+cep	Gene	2	Phage	Phage	phage	MobileOG	cep	Colonization factor	cep
+csm6	Gene	2	Cellular Processes and Signaling/Information Storage and Processing	Cellular Processes and Signaling	KT	Eggnog	csm6	CRISPR-associated protein NE0113 (Cas_NE0113)	csm6
+ctxA	Gene	1	Virulence	Virulence	Virulence: Exotoxin	VFDB	ctxA	Causes severe disruption of intestinal cell function, leading to the watery secretory diarrhea characteristic of cholera	ctxA
+ctxB	Gene	1	Virulence	Virulence	Virulence: Exotoxin	VFDB	ctxB	Causes severe disruption of intestinal cell function, leading to the watery secretory diarrhea characteristic of cholera	ctxB
+emrD3~~~araJ	Gene	4	Metabolism	Metabolism	EGP	Eggnog	emrD3	Major Facilitator Superfamily	emrD3
+group_1088	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1088	Relaxase/Mobilisation nuclease domain	
+group_1128	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_1128	T5orf172	
+group_11324	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	lysR	Transcriptional regulator	lysR
+group_11485	Gene	1	Metabolism	Metabolism	S	Eggnog	group_11485	COG0110 Acetyltransferase (isoleucine patch superfamily)	
+group_11486	Gene	1	Metabolism	Metabolism	S	Eggnog	catB9	COG0110 Acetyltransferase (isoleucine patch superfamily)	catB9
+group_11621	Gene	1	Metabolism	Metabolism	S	Eggnog	group_11621	YjbR	
+group_1167	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_1167	Belongs to the 'phage' integrase family	
+group_1215	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1215	Protein of unknown function (DUF3644)	
+group_127	Gene	1	Metabolism	Metabolism	P	Eggnog	group_127	Magnesium transport protein CorA	
+group_128	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	D	Eggnog	group_128	PFAM cell divisionFtsK SpoIIIE	
+group_1300	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	group_1300	Trypsin-like serine proteases, typically periplasmic, contain C-terminal PDZ domain	
+group_131	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_131	nuclear chromosome segregation	
+group_1325	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_1325	Pfam:DUF955	
+group_1344	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	U	Eggnog	group_1344	Polysaccharide biosynthesis protein	
+group_1408	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1408	HEPN domain	
+group_1446	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_1446	Type I restriction modification DNA specificity domain	
+group_1462	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	D	Eggnog	group_1462	ATPase of the PP-loop superfamily implicated in cell cycle control	
+group_1477	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1477	ATP-binding protein involved in virulence	
+group_1535	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	D	Eggnog	group_1535	tRNA processing	
+group_1545	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	group_1545	ATPase family associated with various cellular activities (AAA)	
+group_1549	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_1549	Glycosyl transferases group 1	
+group_1584	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_1584	type I restriction modification DNA specificity domain	
+group_1587	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1587	Phage capsid family	
+group_1591	Gene	1	Metabolism	Metabolism	E	Eggnog	group_1591	Belongs to the DegT DnrJ EryC1 family	
+group_1603	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_1603	Glycosyltransferase Family 4	
+group_1615	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_1615	O-Antigen ligase	
+group_1623	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1623	Beta protein	
+group_1626	Gene	1	Metabolism	Metabolism	F	Eggnog	group_1626	Thymidylate synthase	
+group_1655	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	pseI	NeuB family	pseI
+group_1656	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1656	Beta-lactamase superfamily domain	
+group_1667	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1667	Phage portal protein	
+group_168	Gene	1	Information Storage and Processing	Information Storage and Processing	KL	Eggnog	group_168	Type III restriction enzyme, res subunit	
+group_1680	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1680	Macro domain	
+group_1727	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1727	Protein of unknown function (DUF3187)	
+group_176	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_176	Superfamily II DNA RNA helicases, SNF2 family	
+group_1791	Gene	2	Metabolism	Metabolism	S	Eggnog	group_1791	Adenine-specific methyltransferase EcoRI	
+group_1799	Gene	1	Phage	Phage	phage	MobileOG	group_1799	putative phage abortive infection protein	
+group_1831	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	dprA	DNA recombination-mediator protein A	dprA
+group_1837	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_1837	Restriction endonuclease	
+group_1838	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1838	Acetyltransferase (GNAT) domain	
+group_1866	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	nlpD	COG0739 Membrane proteins related to metalloendopeptidases	nlpD
+group_1917	Gene	1	Metabolism	Metabolism	G	Eggnog	group_1917	beta-fructofuranosidase activity	
+group_1946	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_1946	PFAM Glycosyl transferase family 2	
+group_1959	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	rdgC	May be involved in recombination	rdgC
+group_1988	Gene	1	Cellular Processes and Signaling/Information Storage and Processing	Cellular Processes and Signaling	KT	Eggnog	group_1988	In eubacteria ppGpp (guanosine 3'-diphosphate 5-' diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance	
+group_1999	Gene	1	Metabolism	Metabolism	S	Eggnog	group_1999	Capsule biosynthesis GfcC	
+group_2054	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2054	PD-(D/E)XK nuclease superfamily	
+group_2067	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_2067	Restriction endonuclease EcoRI	
+group_2074	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_2074	HNH nucleases	
+group_2101	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2101	Protein of unknown function (DUF2971)	
+group_22	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_22	Domain of unknown function (DUF1998)	
+group_2330	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_2330	Outer membrane lipoprotein-sorting protein	
+group_2356	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2356	FRG	
+group_2419	Gene	2	Metabolism	Metabolism	S	Eggnog	group_2419	Protein of unknown function (DUF1293)	
+group_2422	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2422	AAA ATPase domain	
+group_2455	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_2455	HNH nucleases	
+group_2477	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_2477	Activates KDO (a required 8-carbon sugar) for incorporation into bacterial lipopolysaccharide in Gram-negative bacteria	
+group_2511	Gene	4	Metabolism	Metabolism	S	Eggnog	group_2511	Domain of unknown function (DUF4123)	
+group_2517	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2517	Domain of unknown function (DUF4123)	
+group_2526	Gene	2	Metabolism	Metabolism	E	Eggnog	group_2526	IGPS catalyzes the conversion of PRFAR and glutamine to IGP, AICAR and glutamate. The HisF subunit catalyzes the cyclization activity that produces IGP and AICAR from PRFAR using the ammonia provided by the HisH subunit	
+group_2549	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2549	Phage tail assembly chaperone proteins, E, or 41 or 14	
+group_2590	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	T	Eggnog	group_2590	Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase	
+group_265	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_265	RAMP superfamily	
+group_2665	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2665	Domain of unknown function (DUF4336)	
+group_2682	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_2682	Cytidylyltransferase	
+group_2689	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_2689	Pfam:DUF4102	
+group_2722	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2722	Domain of unknown function (DUF4145)	
+group_2763	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_2763	DNA-(Apurinic or apyrimidinic site) lyase	
+group_2767	Gene	1	Metabolism	Metabolism	H	Eggnog	group_2767	Glycosyl transferases group 1	
+group_2774	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_2774	HNH nucleases	
+group_2782	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2782	Bacterial transferase hexapeptide (six repeats)	
+group_2786	Gene	1	Metabolism	Metabolism	E	Eggnog	asnB	asparagine	asnB
+group_2833	Gene	3	Metabolism	Metabolism	S	Eggnog	group_2833	Evidence 5 No homology to any previously reported sequences	
+group_2848	Gene	2	Metabolism	Metabolism	S	Eggnog	group_2848	Haloacid dehalogenase-like hydrolase	
+group_2853	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	NT	Eggnog	group_2853	methyl-accepting chemotaxis protein	
+group_2909	Gene	1	Metabolism	Metabolism	S	Eggnog	group_2909	Hydrolase	
+group_2933	Gene	1	Metabolism	Metabolism	S	Eggnog	darT	Domain of unknown function (DUF4433)	darT
+group_2947	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	nlpD	COG0739 Membrane proteins related to metalloendopeptidases	nlpD
+group_2948	Gene	1	Phage	Phage	phage	MobileOG	group_2948	Phage protein	
+group_3018	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_3018	tetR family	
+group_3032	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3032	Inovirus Gp2	
+group_3033	Gene	1	Phage	Phage	phage	MobileOG	group_3033	Phage abortive infection protein	
+group_304	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_304	COG1943 Transposase and inactivated derivatives	
+group_3063	Gene	2	Metabolism	Metabolism	E	Eggnog	hisH	IGPS catalyzes the conversion of PRFAR and glutamine to IGP, AICAR and glutamate. The HisH subunit provides the glutamine amidotransferase activity that produces the ammonia necessary to HisF for the synthesis of IGP and AICAR	hisH
+group_3080	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	marR	Transcriptional regulator	marR
+group_3158	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_3158	Reverse transcriptase (RNA-dependent DNA polymerase)	
+group_3167	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	yafY	Transcriptional regulator	yafY
+group_3231	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	araC	DJ-1/PfpI family	araC
+group_3285	Gene	4	Information Storage and Processing	Information Storage and Processing	K	Eggnog	araC	COG2207 AraC-type DNA-binding domain-containing proteins	araC
+group_3325	Gene	2	Metabolism	Metabolism	S	Eggnog	group_3325	Belongs to the UPF0319 family	
+group_3342	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3342	AAA ATPase domain	
+group_3374	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_3374	NAD+ binding	
+group_3384	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_3384	AAA ATPase domain	
+group_341	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	T	Eggnog	group_341	Nacht domain	
+group_3434	Gene	3	Cellular Processes and Signaling	Cellular Processes and Signaling	U	Eggnog	pilX	type II secretion system protein K	pilX
+group_3449	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_3449	Acetyltransferase (GNAT) domain	
+group_3452	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_3452	LlaJI restriction endonuclease	
+group_3487	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	phnO	Acetyltransferase (GNAT) domain	phnO
+group_3491	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_3491	Acetyltransferase (GNAT) domain	
+group_3494	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_3494	3' exoribonuclease, RNase T-like	
+group_3497	Gene	2	Metabolism	Metabolism	S	Eggnog	group_3497	Beta/gamma crystallins	
+group_3512	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_3512	endonuclease activity	
+group_3556	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3556	Putative phage abortive infection protein	
+group_3566	Gene	2	Metabolism	Metabolism	Q	Eggnog	group_3566	Protein of unknown function (DUF3465)	
+group_3573	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_3573	Required for replicative DNA synthesis. This DNA polymerase also exhibits 3' to 5' exonuclease activity	
+group_3574	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3574	Domain of unknown function (DUF4468) with TBP-like fold	
+group_3577	Gene	2	Metabolism	Metabolism	S	Eggnog	group_3577	Protein of unknown function (DUF4238)	
+group_3589	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3589	Protein of unknown function (DUF1778)	
+group_3603	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3603	ParE toxin of type II toxin-antitoxin system, parDE	
+group_3633	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_3633	HsdM N-terminal domain	
+group_3672	Gene	1	Phage	Phage	phage	MobileOG	group_3672	ORF50;Phage protein	
+group_3706	Gene	1	Metabolism	Metabolism	S	Eggnog	group_3706	PFAM Peptidase U35, phage prohead HK97	
+group_3719	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	mcrC	McrBC 5-methylcytosine restriction system component	mcrC
+group_3724	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_3724	Autoinducer binding domain	
+group_3760	Gene	1	Metabolism	Metabolism	Q	Eggnog	group_3760	COG1335 Amidases related to nicotinamidase	
+group_3821	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	parB	Belongs to the ParB family	parB
+group_3826	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	NU	Eggnog	group_3826	Belongs to the N-Me-Phe pilin family	
+group_39	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	recQ	Protein conserved in bacteria	recQ
+group_397	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_397	DNA mismatch repair	
+group_4070	Gene	1	Phage	Phage	phage	MobileOG	group_4070	Phage tail protein	
+group_4104	Gene	1	Metabolism	Metabolism	G	Eggnog	group_4104	Glucuronic acid epimerase	
+group_416	Gene	1	Metabolism	Metabolism	S	Eggnog	group_416	Proteins of 100 residues with WXG	
+group_4172	Gene	2	Metabolism	Metabolism	S	Eggnog	group_4172	Mu-like prophage I protein	
+group_4211	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4211	Inovirus Gp2	
+group_4223	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_4223	AAA domain (dynein-related subfamily)	
+group_424	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_424	RAMP superfamily	
+group_4251	Gene	2	Information Storage and Processing	Information Storage and Processing	J	Eggnog	group_4251	Acetyltransferase (GNAT) domain	
+group_4264	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_4264	Exopolysaccharide biosynthesis protein YbjH	
+group_4267	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4267	MTH538 TIR-like domain (DUF1863)	
+group_4302	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4302	of the RND superfamily	
+group_4471	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4471	TIR domain	
+group_4551	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4551	phage tail tape measure protein	
+group_4615	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4615	Holin of 3TMs, for gene-transfer release	
+group_468	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_468	Phage integrase family	
+group_4695	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_4695	BRO family, N-terminal domain	
+group_4740	Gene	1	Phage	Phage	phage	MobileOG	group_4740	Phage protein	
+group_4831	Gene	3	Cellular Processes and Signaling	Cellular Processes and Signaling	NU	Eggnog	group_4831	Belongs to the N-Me-Phe pilin family	
+group_4861	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_4861	Nuclease-related domain	
+group_4896	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_4896	Helicase conserved C-terminal domain	
+group_4900	Gene	4	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	lysM	LysM domain	lysM
+group_4904	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	vasX	LysM domain	vasX
+group_4969	Gene	1	Metabolism	Metabolism	G	Eggnog	group_4969	cellulose 1,4-beta-cellobiosidase activity	
+group_4971	Gene	1	Metabolism	Metabolism	S	Eggnog	group_4971	Polysaccharide biosynthesis protein	
+group_502	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_502	SNF2 family N-terminal domain	
+group_5036	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	NU	Eggnog	group_5036	Pfam:N_methyl_2	
+group_5131	Gene	1	Metabolism	Metabolism	S	Eggnog	group_5131	Domain of unknown function (DUF1993)	
+group_5139	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_5139	Gram-negative porin	
+group_5140	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	mcrC	McrBC 5-methylcytosine restriction system component	mcrC
+group_5154	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpA	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpA
+group_519	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_519	ABC transporter transmembrane region	
+group_5233	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_5233	Type I restriction modification DNA specificity domain	
+group_5245	Gene	3	Metabolism	Metabolism	S	Eggnog	group_5245	Domain of unknown function (DUF1910)	
+group_5274	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_5274	AAA domain (dynein-related subfamily)	
+group_5298	Gene	1	Metabolism	Metabolism	S	Eggnog	group_5298	AAA ATPase domain	
+group_5322	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_5322	Fic/DOC family	
+group_5433	Gene	1	Metabolism	Metabolism	S	Eggnog	group_5433	Evidence 3 Function proposed based on presence of conserved amino acid motif, structural feature or limited homology	
+group_5441	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	padR	negative regulation of transcription, DNA-templated	padR
+group_5472	Gene	1	Information Storage and Processing/Metabolism	Information Storage and Processing	KQ	Eggnog	ubiE	transcriptional regulators	ubiE
+group_5488	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	D	Eggnog	group_5488	nuclear chromosome segregation	
+group_5492	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_5492	Reverse transcriptase (RNA-dependent DNA polymerase)	
+group_5566	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_5566	Acetyltransferase (GNAT) domain	
+group_5702	Gene	2	Phage	Phage	phage	MobileOG	group_5702	Minor capsid protein;hypothetical protein	
+group_5722	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	mcrB	GTPase subunit of restriction endonuclease	mcrB
+group_5867	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	alpA	Prophage CP4-57 regulatory protein (AlpA)	alpA
+group_5905	Gene	1	Metabolism	Metabolism	S	Eggnog	group_5905	PFAM KAP P-loop domain protein	
+group_5907	Gene	2	Metabolism	Metabolism	S	Eggnog	group_5907	Esterase-like activity of phytase	
+group_6014	Gene	3	Metabolism	Metabolism	S	Eggnog	group_6014	Protein of unknown function (DUF2787)	
+group_6033	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_6033	endonuclease activity	
+group_6071	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_6071	transferase activity, transferring amino-acyl groups	
+group_6081	Gene	1	Metabolism	Metabolism	Q	Eggnog	group_6081	COG1335 Amidases related to nicotinamidase	
+group_6125	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6125	Acetyltransferase (GNAT) domain	
+group_6138	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	group_6138	Peptidase family M48	
+group_6140	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_6140	transcriptional regulator	
+group_6257	Gene	1	Metabolism	Metabolism	H	Eggnog	group_6257	C-5 cytosine-specific DNA methylase	
+group_6259	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_6259	PFAM lipopolysaccharide biosynthesis	
+group_6297	Gene	1	Metabolism	Metabolism	G	Eggnog	group_6297	Histidine phosphatase superfamily (branch 1)	
+group_6347	Gene	2	Metabolism	Metabolism	E	Eggnog	gloA	Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily	gloA
+group_635	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_635	Belongs to the 'phage' integrase family	
+group_6352	Gene	2	Metabolism	Metabolism	S	Eggnog	mazG	MazG nucleotide pyrophosphohydrolase domain	mazG
+group_6366	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6366	acetyltransferase, isoleucine patch superfamily	
+group_6383	Gene	1	Metabolism	Metabolism	S	Eggnog	ydhL	Protein of unknown function (DUF1289)	ydhL
+group_6386	Gene	2	Information Storage and Processing	Information Storage and Processing	J	Eggnog	group_6386	Acetyltransferase (GNAT) domain	
+group_6398	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	rimI	Acetyltransferase (GNAT) domain	rimI
+group_6422	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_6422	DNA integration	
+group_6478	Gene	3	Metabolism	Metabolism	S	Eggnog	group_6478	RNA recognition motif	
+group_6479	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6479	Peptidase M50	
+group_6493	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6493	Pentapeptide repeats (9 copies)	
+group_6497	Gene	2	Metabolism	Metabolism	S	Eggnog	group_6497	Short C-terminal domain	
+group_6529	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_6529	Protein of unknown function (DUF2726)	
+group_6532	Gene	1	Metabolism	Metabolism	S	Eggnog	yecA	Belongs to the UPF0149 family	yecA
+group_6539	Gene	1	Metabolism	Metabolism	E	Eggnog	group_6539	lactoylglutathione lyase activity	
+group_6553	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6553	Domain of unknown function (DUF4365)	
+group_6600	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6600	Inovirus Gp2	
+group_6612	Gene	2	Metabolism	Metabolism	S	Eggnog	group_6612	Protein of unknown function (DUF2787)	
+group_6616	Gene	3	Information Storage and Processing	Information Storage and Processing	L	Eggnog	tnpA	to PID 1054866 PID 2271024	tnpA
+group_6646	Gene	3	Metabolism	Metabolism	S	Eggnog	group_6646	Protein of unknown function (DUF2787)	
+group_6664	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6664	Src homology 3 domains	
+group_6689	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6689	Tautomerase enzyme	
+group_6703	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_6703	anti-repressor protein	
+group_6708	Gene	2	Metabolism	Metabolism	F	Eggnog	group_6708	adenylate kinase	
+group_6717	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6717	FRG domain	
+group_6723	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_6723	Filamentation induced by cAMP protein fic	
+group_6743	Gene	3	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	rfbB	Belongs to the NAD(P)-dependent epimerase dehydratase family. dTDP-glucose dehydratase subfamily	rfbB
+group_6753	Gene	3	Metabolism	Metabolism	H	Eggnog	rfbA	Catalyzes the formation of dTDP-glucose, from dTTP and glucose 1-phosphate, as well as its pyrophosphorolysis	rfbA
+group_6773	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	qdtA	WxcM-like, C-terminal	qdtA
+group_6795	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6795	Inhibitor of apoptosis-promoting Bax1	
+group_680	Gene	1	Metabolism	Metabolism	S	Eggnog	group_680	crispr-associated protein	
+group_6800	Gene	1	Metabolism	Metabolism	S	Eggnog	group_6800	PAAR motif	
+group_6803	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	group_6803	Opioid growth factor receptor (OGFr) conserved region	
+group_6804	Gene	1	Metabolism	Metabolism	I	Eggnog	group_6804	Catalyzes the reversible phosphatidyl group transfer from one phosphatidylglycerol molecule to another to form cardiolipin (CL) (diphosphatidylglycerol) and glycerol	
+group_6806	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_6806	terminase, small subunit	
+group_6813	Gene	1	Metabolism	Metabolism	H	Eggnog	group_6813	C-5 cytosine-specific DNA methylase	
+group_6840	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_6840	COG0451 Nucleoside-diphosphate-sugar epimerases	
+group_6843	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_6843	Transposase DDE domain	
+group_6850	Gene	1	Metabolism	Metabolism	S	Eggnog	mobC	Bacterial mobilisation protein (MobC)	mobC
+group_6860	Gene	1	Metabolism	Metabolism	EGP	Eggnog	group_6860	major facilitator superfamily MFS_1	
+group_6862	Gene	2	Virulence	Virulence	Virulence: Immune modulation	VFDB	ugd	Assisting in evading the host immune system by protecting bacteria from opsonophagocytosis and serum killing	ugd
+group_6871	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_6871	Male sterility protein	
+group_6901	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	alpA	Transcriptional regulator	alpA
+group_6902	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	rnhA	RNase H	rnhA
+group_6905	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_6905	Resolvase, N terminal domain	
+group_6908	Gene	2	Information Storage and Processing	Information Storage and Processing	J	Eggnog	group_6908	Formyl transferase	
+group_6927	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	tnp	Transposase	tnp
+group_6930	Gene	1	Metabolism	Metabolism	E	Eggnog	group_6930	Belongs to the DegT DnrJ EryC1 family	
+group_6947	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	wecB	UDP-N-acetylglucosamine 2-epimerase	wecB
+group_6957	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_6957	Glycosyl transferase 4-like domain	
+group_6958	Gene	2	Metabolism	Metabolism	E	Eggnog	hisH	IGPS catalyzes the conversion of PRFAR and glutamine to IGP, AICAR and glutamate. The HisH subunit provides the glutamine amidotransferase activity that produces the ammonia necessary to HisF for the synthesis of IGP and AICAR	hisH
+group_6959	Gene	2	Metabolism	Metabolism	E	Eggnog	group_6959	IGPS catalyzes the conversion of PRFAR and glutamine to IGP, AICAR and glutamate. The HisF subunit catalyzes the cyclization activity that produces IGP and AICAR from PRFAR using the ammonia provided by the HisH subunit	
+group_696	Gene	1	Metabolism	Metabolism	S	Eggnog	group_696	Phage Terminase	
+group_6966	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	group_6966	Glycosyltransferase Family 4	
+group_721	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_721	Calcineurin-like phosphoesterase	
+group_7214	Gene	1	Metabolism	Metabolism	Q	Eggnog	group_7214	COG2931 RTX toxins and related Ca2 -binding proteins	
+group_7215	Gene	1	Metabolism	Metabolism	C	Eggnog	nfsA	NAD(P)h-flavin oxidoreductase	nfsA
+group_7216	Gene	1	Metabolism	Metabolism	Q	Eggnog	group_7216	Dienelactone hydrolase family	
+group_7217	Gene	1	Metabolism	Metabolism	S	Eggnog	group_7217	Domain of unknown function (DUF1904)	
+group_7218	Gene	1	Metabolism	Metabolism	S	Eggnog	group_7218	Erythromycin esterase	
+group_729	Gene	2	Metabolism	Metabolism	E	Eggnog	group_729	HMGL-like	
+group_730	Gene	1	Metabolism	Metabolism	E	Eggnog	group_730	PFAM Pyruvate carboxyltransferase	
+group_755	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_755	Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase	
+group_859	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	group_859	RAMP superfamily	
+group_8699	Gene	1	Metabolism	Metabolism	S	Eggnog	copG	Protein of unknown function, DUF	copG
+group_930	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	V	Eggnog	group_930	Type I restriction modification DNA specificity domain	
+group_949	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	group_949	sequence-specific DNA binding	
+grpB	Gene	1	Metabolism	Metabolism	S	Eggnog	grpB	Psort location Cytoplasmic, score	grpB
+hsdR	Gene	2	Information Storage and Processing	Information Storage and Processing	L	Eggnog	hsdR	COG4096 Type I site-specific restriction-modification system, R (restriction) subunit and related helicases	hsdR
+iteS	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	iteS	Subtilase family	iteS
+lprI	Gene	1	Metabolism	Metabolism	S	Eggnog	lprI	Lysozyme inhibitor LprI	lprI
+lysR	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	lysR	Transcriptional regulator	lysR
+nicK	Gene	1	Phage	Phage	phage	MobileOG	nicK	Replication initiation factor	nicK
+otnA	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	otnA	Periplasmic protein involved in polysaccharide export	otnA
+pseF	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	pseF	Cytidylyltransferase	pseF
+pseG	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	pseG	Spore coat polysaccharide biosynthesis protein	pseG
+qatA	Gene	1	Metabolism	Metabolism	S	Eggnog	qatA	KAP family P-loop domain	qatA
+qatB	Gene	1	Phage	Phage	phage	MobileOG	qatB	Qat anti-phage system associated protein QatB	qatB
+qatC	Gene	1	Metabolism	Metabolism	F	Eggnog	qatC	PP-loop superfamily ATPase	qatC
+qatD	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	qatD	TatD related DNase	qatD
+qdtA	Gene	1	Metabolism	Metabolism	S	Eggnog	qdtA	WxcM-like, C-terminal	qdtA
+rnhA	Gene	1	Information Storage and Processing	Information Storage and Processing	L	Eggnog	rnhA	Endonuclease that specifically degrades the RNA of RNA- DNA hybrids	rnhA
+tcpA	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpI	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpI
+tcpB	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpB	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpB
+tcpC	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpC	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpC
+tcpD	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpD	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpD
+tcpE	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpE	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpE
+tcpF	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpF	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpF
+tcpH	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpH	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpH
+tcpJ	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpJ	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpJ
+tcpP	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpP	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpP
+tcpQ	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpQ	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpQ
+tcpR	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpR	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpR
+tcpS	Gene	1	Virulence	Virulence	Virulence: Adherence	VFDB	tcpS	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpS
+tcpT	Gene	2	Virulence	Virulence	Virulence: Adherence	VFDB	tcpT	Crucial for V.cholerae to establish colonization in vivo and expressed before CT; The receptor for entry of CTXphi (the filamentous phage encoding the cholera toxin genes) into the cell is the TCP; TcpA appears to be a coat protein for VPIphi	tcpT
+thsA	Gene	1	Information Storage and Processing	Information Storage and Processing	K	Eggnog	thsA	NAD-dependent protein	thsA
+thsB	Gene	1	Metabolism	Metabolism	S	Eggnog	thsB	MTH538 TIR-like domain (DUF1863)	thsB
+tpx	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	tpx	Thiol-specific peroxidase that catalyzes the reduction of hydrogen peroxide and organic hydroperoxides to water and alcohols, respectively. Plays a role in cell protection against oxidative stress by detoxifying peroxides	tpx
+vapE	Gene	1	Metabolism	Metabolism	S	Eggnog	vapE	Virulence-associated protein E	vapE
+wbfD	Gene	1	Metabolism	Metabolism	S	Eggnog	wbfD	Group 4 capsule polysaccharide lipoprotein gfcB, YjbF	wbfD
+wbfE	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	wbfE	Outer membrane protein beta-barrel domain	wbfE
+wbpC	Gene	2	Metabolism	Metabolism	I	Eggnog	wbpC	Acyltransferase	wbpC
+wbpG	Gene	2	Cellular Processes and Signaling	Cellular Processes and Signaling	D	Eggnog	wbpG	ATPase of the PP-loop superfamily implicated in cell cycle control	wbpG
+wbuB	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	M	Eggnog	wbuB	Glycosyl transferase 4-like domain	wbuB
+yckC	Gene	2	Metabolism	Metabolism	S	Eggnog	yckC	membrane protein domain	yckC
+yegD	Gene	1	Cellular Processes and Signaling	Cellular Processes and Signaling	O	Eggnog	yegD	COG0443 Molecular chaperone	yegD
+yegL	Gene	1	Metabolism	Metabolism	S	Eggnog	yegL	von willebrand factor, type A	yegL
+yjgN	Gene	1	Metabolism	Metabolism	S	Eggnog	yjgN	Bacterial protein of unknown function (DUF898)	yjgN
+yozG	Gene	2	Information Storage and Processing	Information Storage and Processing	K	Eggnog	yozG	Cro/C1-type HTH DNA-binding domain	yozG

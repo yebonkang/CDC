@@ -1,0 +1,76 @@
+2026-04-22 17:07:59,165 [scoary: DEBUG] Scoary2 Version: 0.0.15
+2026-04-22 17:07:59,165 [scoary: INFO] Loading traits...
+2026-04-22 17:07:59,165 [scoary.load_traits: DEBUG] Loading binary traits: traits='/scratch/projects/CFP03/CFP03-CF-054/deborah/CDC/pangenome/scoary_input/phenotype-clade.csv' delimiter=','
+2026-04-22 17:07:59,318 [scoary.load_traits: DEBUG] Loaded binary traits_df:
+              US Lineage 10  ...  Isolate PNUSAV005505
+Isolate                      ...                      
+2016V-1102             True  ...                 False
+2019V-1207            False  ...                 False
+2019V-1210            False  ...                 False
+2019V-1237            False  ...                 False
+2019V-1248            False  ...                 False
+...                     ...  ...                   ...
+PNUSAV005320          False  ...                 False
+PNUSAV005403          False  ...                 False
+PNUSAV005404          False  ...                 False
+PNUSAV005462          False  ...                 False
+PNUSAV005505          False  ...                  True
+
+[306 rows x 168 columns]
+2026-04-22 17:07:59,318 [scoary: DEBUG] Setting recursion limit to 93736
+2026-04-22 17:07:59,318 [scoary: INFO] Loading genes...
+2026-04-22 17:08:00,366 [scoary.load_genes: DEBUG] Cols kept: ['PNUSAV003642', 'PNUSAV000494', 'PNUSAV004419', '2020V-1036', 'PNUSAV002569', '2021V-1111', 'PNUSAV000971', '2021V-1165', 'PNUSAV004359', 'PNUSAV004720', '2020V-1099', 'PNUSAV003335', '2019V-1213', 'PNUSAV001581', 'PNUSAV002914', 'PNUSAV001425', '2021V-1028', '2023V-1017', '2021V-1109', 'PNUSAV005176', 'PNUSAV001899', 'PNUSAV001930', 'PNUSAV003923', 'PNUSAV005068', 'PNUSAV003072', 'PNUSAV000815', '2020V-1073', 'PNUSAV005320', '2020V-1116', '2022V-1073', '2021V-1075', 'PNUSAV003580', '2021V-1163', '2019V-1248', 'PNUSAV003421', 'PNUSAV001604', '2022V-1033', 'PNUSAV001955', 'PNUSAV003578', '2020V-1043', 'PNUSAV000539', 'PNUSAV002828', '2022V-1106', 'PNUSAV003417', '2021V-1180', 'PNUSAV003032', 'PNUSAV001148', 'PNUSAV005089', 'PNUSAV001092', '2021V-1172', '2020V-1067', '2022V-1025', '2023V-1095', '2019V-1278', 'PNUSAV002684', '2022V-1042', 'PNUSAV000839', '2021V-1113', 'PNUSAV001577', '2022V-1036', 'PNUSAV004316', '2020V-1030', '2019V-1271', 'PNUSAV000178', 'PNUSAV003383', 'PNUSAV000599', 'PNUSAV004470', 'PNUSAV005175', '2022V-1059', 'PNUSAV001241', 'PNUSAV003427', '2022V-1014', 'PNUSAV003638', 'PNUSAV001606', '2019V-1236', '2021V-1155', 'PNUSAV002726', '2020V-1092', 'PNUSAV000585', '2023V-1181', 'PNUSAV005505', 'PNUSAV000320', '2022V-1159', 'PNUSAV002142', 'PNUSAV003842', 'PNUSAV001578', '2019V-1244', 'PNUSAV003420', '2023V-1084', 'PNUSAV004070', '2020V-1066', '2021V-1169', 'PNUSAV003043', 'PNUSAV004310', '2020V-1120', '2022V-1087', '2021V-1052', 'PNUSAV005341', '2022V-1140', 'PNUSAV002098', 'PNUSAV001603', '2021V-1077', '2021V-1080', '2016V-1041', 'PNUSAV005084', 'PNUSAV004420', '2022V-1169', 'PNUSAV001127', 'PNUSAV001654', 'PNUSAV000290', 'PNUSAV005530', 'PNUSAV004508', '2019V-1276', 'PNUSAV004248', 'PNUSAV001809', '2021V-1037', '2019V-1282', 'PNUSAV000158', 'PNUSAV004589', 'PNUSAV003681', '2015V-1089', 'PNUSAV003080', 'PNUSAV004312', 'PNUSAV003822', '2020V-1006', 'PNUSAV001001', 'PNUSAV005180', '2023V-1008', 'PNUSAV000166', 'PNUSAV004628', 'PNUSAV000644', '2022V-1197', '2019V-1237', 'PNUSAV004812', 'PNUSAV003266', 'PNUSAV000289', 'PNUSAV000611', '2021V-1101', 'PNUSAV000612', 'PNUSAV001729', 'PNUSAV003612', '2019V-1207', '2021V-1148', '2022V-1002', 'PNUSAV001299', '2022V-1193', 'PNUSAV000967', 'PNUSAV002255', 'PNUSAV004327', 'PNUSAV005088', 'PNUSAV000801', 'PNUSAV002871', 'PNUSAV004674', '2022V-1054', 'PNUSAV001672', 'PNUSAV002034', 'PNUSAV003832', 'PNUSAV004062', 'PNUSAV004324', '2021V-1152', 'PNUSAV000624', 'PNUSAV002829', 'PNUSAV000559', '2019V-1210', 'PNUSAV003194', 'PNUSAV004028', '2021V-1118', 'PNUSAV003691', '2020V-1057', 'PNUSAV005462', 'PNUSAV002261', 'PNUSAV004681', 'PNUSAV005387', '2021V-1078', 'PNUSAV004308', 'PNUSAV002827', '2020V-1110', 'PNUSAV001198', 'PNUSAV001278', '2022V-1023', '2020V-1007', 'PNUSAV003078', 'PNUSAV001662', '2019V-1216', '2022V-1164', 'PNUSAV004378', 'PNUSAV004069', 'PNUSAV001888', '2021V-1045', 'PNUSAV003031', 'PNUSAV004646', 'PNUSAV002190', 'PNUSAV001470', 'PNUSAV002064', 'PNUSAV003222', '2022V-1064', 'PNUSAV003127', 'PNUSAV003364', 'PNUSAV003425', '2021V-1142', '2020V-1025', 'PNUSAV000625', '2023V-1059', 'PNUSAV002822', 'PNUSAV004687', '2018V-1088', 'PNUSAV001658', 'PNUSAV005403', 'PNUSAV000768', '2022V-1007', 'PNUSAV003195', 'PNUSAV003654', 'PNUSAV004211', '2020V-1010', 'PNUSAV000487', 'PNUSAV001575', 'PNUSAV003846', '2022V-1100', 'PNUSAV003655', 'PNUSAV004339', '2020V-1012', 'PNUSAV001320', '2020V-1045', 'PNUSAV001752', '2020V-1033', 'PNUSAV004501', 'PNUSAV005212', 'PNUSAV003235', '2022V-1004', '2022V-1035', 'PNUSAV000461', '2022V-1152', '2021V-1010', '2023V-1053', 'PNUSAV001158', '2020V-1071', 'PNUSAV001649', 'PNUSAV000171', 'PNUSAV000390', 'PNUSAV004213', 'PNUSAV003651', 'PNUSAV003128', '2019V-1262', 'PNUSAV000549', 'PNUSAV000648', 'PNUSAV004326', 'PNUSAV000182', '2020V-1115', '2022V-1032', '2019V-1204', 'PNUSAV003676', 'PNUSAV002902', 'PNUSAV002912', '2019V-1268', '2019V-1211', '2019V-1258', 'PNUSAV003844', 'PNUSAV000258', 'PNUSAV003429', 'PNUSAV000960', 'PNUSAV001124', 'PNUSAV003709', 'PNUSAV001178', 'PNUSAV004590', '2021V-1034', 'PNUSAV000961', 'PNUSAV000435', 'PNUSAV005404', '2020V-1044', '2023V-1233', 'PNUSAV004153', '2021V-1051', '2021V-1083', 'PNUSAV004826', 'PNUSAV000830', 'PNUSAV000496', 'PNUSAV004941', 'PNUSAV000489', '2021V-1065', 'PNUSAV000579', 'PNUSAV002570', 'PNUSAV003628', 'PNUSAV003829', 'PNUSAV002830', 'PNUSAV000229', '2020V-1001', 'PNUSAV004520', 'PNUSAV004939', 'PNUSAV002952', 'PNUSAV005087', '2020V-1004', '2020V-1041', 'PNUSAV003105', 'PNUSAV001482', 'PNUSAV001872', '2021V-1159', 'PNUSAV000966', 'PNUSAV005402', 'PNUSAV001184', 'PNUSAV001887', 'PNUSAV000345', 'PNUSAV001028', 'PNUSAV004440', '2020V-1019', 'PNUSAV004682', '2016V-1102']
+2026-04-22 17:08:00,366 [scoary.load_genes: DEBUG] Cols dropped: []
+2026-04-22 17:08:00,616 [scoary.load_genes: DEBUG] Loaded gene-list -df:
+            2015V-1089  2016V-1041  ...  PNUSAV005505  PNUSAV005530
+Gene                                ...                            
+group_6792        True        True  ...          True          True
+abrB              True        True  ...          True          True
+group_6009        True        True  ...          True          True
+benE              True        True  ...          True          True
+hutR              True        True  ...          True          True
+...                ...         ...  ...           ...           ...
+group_8          False       False  ...         False         False
+group_4          False       False  ...         False         False
+group_2          False       False  ...         False         False
+group_1          False       False  ...         False         False
+group_0           True       False  ...         False         False
+
+[12351 rows x 306 columns]
+2026-04-22 17:08:00,616 [scoary: INFO] Generating phylogenetic tree from gene presence-absence-matrix...
+2026-04-22 17:08:01,118 [scoary: INFO] Finalizing setup...
+2026-04-22 17:08:05,227 [scoary: INFO] Starting step 1: Fisher's test...
+2026-04-22 17:08:22,473 [scoary: INFO] Step 1 took 0:00:17.237377
+2026-04-22 17:08:22,531 [scoary: INFO] Number of duplicated traits: 0
+2026-04-22 17:08:22,532 [scoary: INFO] Number of non-duplicated traits: 168
+2026-04-22 17:08:22,736 [scoary: INFO] Number of traits left after multiple testing correction: 15
+2026-04-22 17:08:22,736 [scoary: INFO] Starting step 2: Pair picking...
+2026-04-22 17:13:56,267 [scoary: INFO] Step 2 took 0:05:33.525607
+2026-04-22 17:13:56,279 [scoary: DEBUG] Created summary_df:
+                                                    best_fisher_p  ...    best_fq*ep
+Hyper-diverse US Lineage 2.5                         1.149451e-20  ...  9.296435e-19
+US Lineage 5 (CAD-4)                                 1.719841e-13  ...  3.267269e-13
+Hyper-diverse US Lineage 3                           8.046158e-20  ...  1.375712e-18
+US Lineage 17.2                                      1.719841e-13  ...  3.267269e-13
+Hyper-recombinogenic US lineage 3 (novel 36)         1.719841e-13  ...  3.267269e-13
+US Lineage 7 (ST680)                                 1.719841e-13  ...  3.267269e-13
+US Lineage 6                                         5.176780e-15  ...  4.109454e-14
+US Lineage 1                                         8.969907e-26  ...  1.961330e-23
+Hyper-recombinogenic US lineage 2.1 (ELA-2) (O1...   2.588390e-14  ...  6.132324e-14
+Haiti HC-2 lineage                                   1.719841e-13  ...  1.306908e-12
+El Tor sister                                        1.719841e-13  ...  6.534539e-13
+US Lineage 10                                        3.909698e-23  ...  6.037345e-20
+O141 Gulf Coast 2                                    1.069028e-35  ...  3.168182e-33
+US Lineage 3 (novel 91)                              1.737174e-16  ...  5.899104e-15
+US Lineage 11                                        1.719841e-13  ...  1.633635e-12
+
+[15 rows x 4 columns]
+2026-04-22 17:13:56,291 [scoary.final_overview: INFO] Copying exploration app...
+2026-04-22 17:13:56,388 [scoary.final_overview: DEBUG] Adding preliminary summary.tsv...
+2026-04-22 17:13:56,397 [scoary.final_overview: INFO] Calculating dendrogram linkage matrix...
+2026-04-22 17:13:56,397 [scoary.final_overview: INFO] Calculating dendrogram based on binary data using jaccard distances...
+2026-04-22 17:13:56,404 [scoary.final_overview: INFO] Calculating dendrogram plot...
+2026-04-22 17:13:56,951 [scoary.final_overview: INFO] Saving sorted summary.tsv...
+2026-04-22 17:13:56,956 [scoary: INFO] Cleaning up...
+2026-04-22 17:13:58,026 [scoary: INFO] Complete success!
+2026-04-22 17:13:58,026 [scoary: INFO] Took 0:05:58.861243

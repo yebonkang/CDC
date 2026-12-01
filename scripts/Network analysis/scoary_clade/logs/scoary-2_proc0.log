@@ -1,0 +1,69 @@
+2026-04-22 17:08:08,743 [scoary: INFO] Setting up trait analysis worker 0
+2026-04-22 17:08:09,641 [scoary.analyze_trait: DEBUG] Analyzing trait='O141 Gulf Coast 2', step 1: Fisher's test
+2026-04-22 17:08:09,894 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-diverse US Lineage 3', step 1: Fisher's test
+2026-04-22 17:08:10,182 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-recombinogenic US lineage 2.1 (ELA-2) (O1 CTX-)', step 1: Fisher's test
+2026-04-22 17:08:10,391 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 17.2', step 1: Fisher's test
+2026-04-22 17:08:10,601 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 3 (novel 91)', step 1: Fisher's test
+2026-04-22 17:08:10,815 [scoary.analyze_trait: DEBUG] Analyzing trait='Haiti HC-2 lineage', step 1: Fisher's test
+2026-04-22 17:08:11,018 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2016V-1041', step 1: Fisher's test
+2026-04-22 17:08:11,211 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1211', step 1: Fisher's test
+2026-04-22 17:08:11,402 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1236', step 1: Fisher's test
+2026-04-22 17:08:11,598 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1268', step 1: Fisher's test
+2026-04-22 17:08:11,783 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1282', step 1: Fisher's test
+2026-04-22 17:08:11,982 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1007', step 1: Fisher's test
+2026-04-22 17:08:12,176 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1030', step 1: Fisher's test
+2026-04-22 17:08:12,366 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1043', step 1: Fisher's test
+2026-04-22 17:08:12,659 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1071', step 1: Fisher's test
+2026-04-22 17:08:12,846 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1116', step 1: Fisher's test
+2026-04-22 17:08:13,040 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1075', step 1: Fisher's test
+2026-04-22 17:08:13,236 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1113', step 1: Fisher's test
+2026-04-22 17:08:13,494 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1152', step 1: Fisher's test
+2026-04-22 17:08:13,681 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1163', step 1: Fisher's test
+2026-04-22 17:08:13,867 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2022V-1014', step 1: Fisher's test
+2026-04-22 17:08:14,059 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2022V-1036', step 1: Fisher's test
+2026-04-22 17:08:14,244 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2022V-1193', step 1: Fisher's test
+2026-04-22 17:08:14,427 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2023V-1095', step 1: Fisher's test
+2026-04-22 17:08:14,616 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000229', step 1: Fisher's test
+2026-04-22 17:08:14,810 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000435', step 1: Fisher's test
+2026-04-22 17:08:15,092 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000549', step 1: Fisher's test
+2026-04-22 17:08:15,276 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000585', step 1: Fisher's test
+2026-04-22 17:08:15,463 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000648', step 1: Fisher's test
+2026-04-22 17:08:15,664 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000960', step 1: Fisher's test
+2026-04-22 17:08:15,842 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001092', step 1: Fisher's test
+2026-04-22 17:08:16,027 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001148', step 1: Fisher's test
+2026-04-22 17:08:16,218 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001198', step 1: Fisher's test
+2026-04-22 17:08:16,405 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001470', step 1: Fisher's test
+2026-04-22 17:08:16,603 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001577', step 1: Fisher's test
+2026-04-22 17:08:16,797 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001658', step 1: Fisher's test
+2026-04-22 17:08:16,983 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001899', step 1: Fisher's test
+2026-04-22 17:08:17,170 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002064', step 1: Fisher's test
+2026-04-22 17:08:17,453 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002570', step 1: Fisher's test
+2026-04-22 17:08:17,670 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002914', step 1: Fisher's test
+2026-04-22 17:08:17,868 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003417', step 1: Fisher's test
+2026-04-22 17:08:18,085 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003425', step 1: Fisher's test
+2026-04-22 17:08:18,285 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003628', step 1: Fisher's test
+2026-04-22 17:08:18,470 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003676', step 1: Fisher's test
+2026-04-22 17:08:18,658 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003822', step 1: Fisher's test
+2026-04-22 17:08:18,846 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003832', step 1: Fisher's test
+2026-04-22 17:08:19,034 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004062', step 1: Fisher's test
+2026-04-22 17:08:19,235 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004213', step 1: Fisher's test
+2026-04-22 17:08:19,424 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004248', step 1: Fisher's test
+2026-04-22 17:08:19,616 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004327', step 1: Fisher's test
+2026-04-22 17:08:19,886 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004420', step 1: Fisher's test
+2026-04-22 17:08:20,072 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004470', step 1: Fisher's test
+2026-04-22 17:08:20,274 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004520', step 1: Fisher's test
+2026-04-22 17:08:20,505 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004682', step 1: Fisher's test
+2026-04-22 17:08:20,700 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004939', step 1: Fisher's test
+2026-04-22 17:08:20,892 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005087', step 1: Fisher's test
+2026-04-22 17:08:21,084 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005175', step 1: Fisher's test
+2026-04-22 17:08:21,275 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005404', step 1: Fisher's test
+2026-04-22 17:08:21,462 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005505', step 1: Fisher's test
+2026-04-22 17:08:27,003 [scoary: INFO] Setting up trait analysis worker 0
+2026-04-22 17:08:27,951 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 10', step 2: Pair picking
+2026-04-22 17:09:55,275 [scoary.permutations: DEBUG] US Lineage 10: reused 101 out of 363
+2026-04-22 17:09:55,371 [scoary.analyze_trait: DEBUG] Analyzing trait='O141 Gulf Coast 2', step 2: Pair picking
+2026-04-22 17:12:17,997 [scoary.permutations: DEBUG] O141 Gulf Coast 2: reused 188 out of 662
+2026-04-22 17:12:18,095 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 3 (novel 91)', step 2: Pair picking
+2026-04-22 17:13:20,493 [scoary.permutations: DEBUG] US Lineage 3 (novel 91): reused 148 out of 356
+2026-04-22 17:13:20,564 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 11', step 2: Pair picking
+2026-04-22 17:13:55,856 [scoary.permutations: DEBUG] US Lineage 11: reused 117 out of 228

@@ -1,0 +1,72 @@
+2026-04-22 17:08:08,416 [scoary: INFO] Setting up trait analysis worker 2
+2026-04-22 17:08:09,637 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 10', step 1: Fisher's test
+2026-04-22 17:08:09,896 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-diverse US Lineage 2.5', step 1: Fisher's test
+2026-04-22 17:08:10,196 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 6', step 1: Fisher's test
+2026-04-22 17:08:10,393 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 1', step 1: Fisher's test
+2026-04-22 17:08:10,658 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 5 (CAD-4)', step 1: Fisher's test
+2026-04-22 17:08:10,866 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2015V-1089', step 1: Fisher's test
+2026-04-22 17:08:11,083 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1204', step 1: Fisher's test
+2026-04-22 17:08:11,295 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1216', step 1: Fisher's test
+2026-04-22 17:08:11,481 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1244', step 1: Fisher's test
+2026-04-22 17:08:11,678 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2019V-1276', step 1: Fisher's test
+2026-04-22 17:08:11,866 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1001', step 1: Fisher's test
+2026-04-22 17:08:12,051 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1010', step 1: Fisher's test
+2026-04-22 17:08:12,243 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1033', step 1: Fisher's test
+2026-04-22 17:08:12,433 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1045', step 1: Fisher's test
+2026-04-22 17:08:12,719 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2020V-1073', step 1: Fisher's test
+2026-04-22 17:08:12,909 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1028', step 1: Fisher's test
+2026-04-22 17:08:13,096 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1109', step 1: Fisher's test
+2026-04-22 17:08:13,311 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1142', step 1: Fisher's test
+2026-04-22 17:08:13,544 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1155', step 1: Fisher's test
+2026-04-22 17:08:13,738 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2021V-1165', step 1: Fisher's test
+2026-04-22 17:08:13,928 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2022V-1023', step 1: Fisher's test
+2026-04-22 17:08:14,115 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2022V-1159', step 1: Fisher's test
+2026-04-22 17:08:14,305 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate 2023V-1084', step 1: Fisher's test
+2026-04-22 17:08:14,492 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000158', step 1: Fisher's test
+2026-04-22 17:08:14,685 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000390', step 1: Fisher's test
+2026-04-22 17:08:14,872 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000489', step 1: Fisher's test
+2026-04-22 17:08:15,151 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000559', step 1: Fisher's test
+2026-04-22 17:08:15,336 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000599', step 1: Fisher's test
+2026-04-22 17:08:15,523 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV000830', step 1: Fisher's test
+2026-04-22 17:08:15,711 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001001', step 1: Fisher's test
+2026-04-22 17:08:15,892 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001124', step 1: Fisher's test
+2026-04-22 17:08:16,077 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001184', step 1: Fisher's test
+2026-04-22 17:08:16,262 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001425', step 1: Fisher's test
+2026-04-22 17:08:16,446 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001482', step 1: Fisher's test
+2026-04-22 17:08:16,632 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001606', step 1: Fisher's test
+2026-04-22 17:08:16,821 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001752', step 1: Fisher's test
+2026-04-22 17:08:17,010 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV001930', step 1: Fisher's test
+2026-04-22 17:08:17,196 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002255', step 1: Fisher's test
+2026-04-22 17:08:17,385 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002569', step 1: Fisher's test
+2026-04-22 17:08:17,670 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV002827', step 1: Fisher's test
+2026-04-22 17:08:17,860 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003383', step 1: Fisher's test
+2026-04-22 17:08:18,049 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003421', step 1: Fisher's test
+2026-04-22 17:08:18,277 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003612', step 1: Fisher's test
+2026-04-22 17:08:18,466 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003655', step 1: Fisher's test
+2026-04-22 17:08:18,657 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003681', step 1: Fisher's test
+2026-04-22 17:08:18,850 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV003846', step 1: Fisher's test
+2026-04-22 17:08:19,040 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004069', step 1: Fisher's test
+2026-04-22 17:08:19,234 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004211', step 1: Fisher's test
+2026-04-22 17:08:19,424 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004316', step 1: Fisher's test
+2026-04-22 17:08:19,615 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004326', step 1: Fisher's test
+2026-04-22 17:08:19,809 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004359', step 1: Fisher's test
+2026-04-22 17:08:19,997 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004440', step 1: Fisher's test
+2026-04-22 17:08:20,306 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004628', step 1: Fisher's test
+2026-04-22 17:08:20,523 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV004720', step 1: Fisher's test
+2026-04-22 17:08:20,708 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005068', step 1: Fisher's test
+2026-04-22 17:08:20,898 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005088', step 1: Fisher's test
+2026-04-22 17:08:21,087 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005180', step 1: Fisher's test
+2026-04-22 17:08:21,274 [scoary.analyze_trait: DEBUG] Analyzing trait='Isolate PNUSAV005403', step 1: Fisher's test
+2026-04-22 17:08:27,280 [scoary: INFO] Setting up trait analysis worker 2
+2026-04-22 17:08:28,261 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-diverse US Lineage 2.5', step 2: Pair picking
+2026-04-22 17:09:47,784 [scoary.permutations: DEBUG] Hyper-diverse US Lineage 2.5: reused 122 out of 351
+2026-04-22 17:09:47,868 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 5 (CAD-4)', step 2: Pair picking
+2026-04-22 17:10:35,596 [scoary.permutations: DEBUG] US Lineage 5 (CAD-4): reused 90 out of 243
+2026-04-22 17:10:35,662 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-diverse US Lineage 3', step 2: Pair picking
+2026-04-22 17:11:36,835 [scoary.permutations: DEBUG] Hyper-diverse US Lineage 3: reused 104 out of 306
+2026-04-22 17:11:36,908 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 17.2', step 2: Pair picking
+2026-04-22 17:12:34,893 [scoary.permutations: DEBUG] US Lineage 17.2: reused 129 out of 321
+2026-04-22 17:12:35,039 [scoary.analyze_trait: DEBUG] Analyzing trait='Hyper-recombinogenic US lineage 3 (novel 36)', step 2: Pair picking
+2026-04-22 17:13:15,490 [scoary.permutations: DEBUG] Hyper-recombinogenic US lineage 3 (novel 36): reused 74 out of 211
+2026-04-22 17:13:15,546 [scoary.analyze_trait: DEBUG] Analyzing trait='US Lineage 7 (ST680)', step 2: Pair picking
+2026-04-22 17:13:52,452 [scoary.permutations: DEBUG] US Lineage 7 (ST680): reused 115 out of 232

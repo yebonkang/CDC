@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1280"
+   height="720"
+   overflow="hidden"
+   version="1.1"
+   id="svg46"
+   sodipodi:docname="CDC Isolate process.svg"
+   inkscape:export-filename="CDC Isolate process.png"
+   inkscape:export-xdpi="200"
+   inkscape:export-ydpi="200"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs46" />
+  <sodipodi:namedview
+     id="namedview46"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.42222222"
+     inkscape:cx="627.63158"
+     inkscape:cy="516.31579"
+     inkscape:window-width="1440"
+     inkscape:window-height="830"
+     inkscape:window-x="-6"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g46" />
+  <g
+     id="g46">
+    <rect
+       x="0"
+       y="0"
+       width="1280"
+       height="720"
+       fill="#FFFFFF"
+       id="rect1" />
+    <path
+       d="M77.5001 187.02C77.5001 180.658 82.6576 175.5 89.0198 175.5L362.98 175.5C369.342 175.5 374.5 180.658 374.5 187.02L374.5 331.98C374.5 338.342 369.342 343.5 362.98 343.5L89.0198 343.5C82.6576 343.5 77.5001 338.342 77.5001 331.98Z"
+       stroke="#7F7F7F"
+       stroke-width="3"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path1" />
+    <rect
+       x="91"
+       y="197"
+       width="269"
+       height="59"
+       fill="#FFFFFF"
+       id="rect2" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="700"
+       font-size="44"
+       transform="translate(188.85 243)"
+       id="text2">920</text>
+    <rect
+       x="93"
+       y="251"
+       width="263"
+       height="78"
+       fill="#FFFFFF"
+       id="rect3" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(129.493 273)"
+       id="text3">genomes reported as</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="20"
+       transform="translate(121.32 297)"
+       id="text4">V. cholerae</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(226.667 297)"
+       id="text5">under CDC</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(171.16 321)"
+       id="text6">surveillance</text>
+    <path
+       d="M451.5 187.02C451.5 180.658 456.658 175.5 463.02 175.5L737.98 175.5C744.342 175.5 749.5 180.658 749.5 187.02L749.5 331.98C749.5 338.342 744.342 343.5 737.98 343.5L463.02 343.5C456.658 343.5 451.5 338.342 451.5 331.98Z"
+       stroke="#7F7F7F"
+       stroke-width="3"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path6" />
+    <rect
+       x="466"
+       y="197"
+       width="268"
+       height="59"
+       fill="#FFFFFF"
+       id="rect6" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="700"
+       font-size="44"
+       transform="translate(563.25 243)"
+       id="text7">834</text>
+    <rect
+       x="468"
+       y="264"
+       width="264"
+       height="46"
+       fill="#FFFFFF"
+       id="rect7" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(558.75 294)"
+       id="text8">genomes</text>
+    <path
+       d="M826.5 187.02C826.5 180.658 831.658 175.5 838.02 175.5L1111.98 175.5C1118.34 175.5 1123.5 180.658 1123.5 187.02L1123.5 331.98C1123.5 338.342 1118.34 343.5 1111.98 343.5L838.02 343.5C831.658 343.5 826.5 338.342 826.5 331.98Z"
+       stroke="#7F7F7F"
+       stroke-width="3"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       fill="#FFFFFF"
+       fill-rule="evenodd"
+       id="path8" />
+    <rect
+       x="840"
+       y="197"
+       width="269"
+       height="59"
+       fill="#FFFFFF"
+       id="rect8" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="700"
+       font-size="44"
+       transform="translate(937.65 243)"
+       id="text9">812</text>
+    <rect
+       x="843"
+       y="264"
+       width="263"
+       height="46"
+       fill="#FFFFFF"
+       id="rect9" />
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(875.477 282)"
+       id="text10">Confirmed</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="20"
+       transform="translate(973.477 282)"
+       id="text11">V. cholerae</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="20"
+       transform="translate(933.15 306)"
+       id="text12">genomes</text>
+    <path
+       d="M380 252 433 252 433 256 380 256ZM431 248 443 254 431 260Z"
+       fill="#7F7F7F"
+       id="path12" />
+    <path
+       d="M755 252 807 252 807 256 755 256ZM805 248 817 254 805 260Z"
+       fill="#7F7F7F"
+       id="path13" />
+    <rect
+       x="144"
+       y="371"
+       width="409"
+       height="118"
+       fill="#E7E6E6"
+       id="rect13" />
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(147.339 410)"
+       id="text13">•</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(165.339 410)"
+       id="text14">Dereplication</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(317.773 410)"
+       id="text15">using</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(387.539 410)"
+       id="text16">CDC</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(451.973 410)"
+       id="text17">lab</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(496.406 410)"
+       id="text18">ID</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(532.839 410)"
+       id="text19">&amp;</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(165.339 439)"
+       id="text20">metadata</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(272.006 439)"
+       id="text21">(date</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(333.339 439)"
+       id="text22">&amp;</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(356.006 439)"
+       id="text23">location)</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(147.339 468)"
+       id="text24">•</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(165.339 468)"
+       id="text25">Isolates</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(254.673 468)"
+       id="text26">outside</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(338.673 468)"
+       id="text27">of</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(365.339 468)"
+       id="text28">the</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(405.339 468)"
+       id="text29">US</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(445.339 468)"
+       id="text30">excluded</text>
+    <text
+       fill="#17324E"
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="700"
+       font-size="20"
+       transform="translate(160.327 169)"
+       id="text31">Initial dataset</text>
+    <rect
+       x="623"
+       y="370"
+       width="457"
+       height="96"
+       fill="#E7E6E6"
+       id="rect31" />
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(626.621 412)"
+       id="text32">•</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(644.621 412)"
+       id="text33">Exclude isolates incorrectly assigned as</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="24"
+       transform="translate(644.621 441)"
+       id="text34">V.</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="24"
+       transform="translate(672.175 441)"
+       id="text35">cholerae</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(770.841 441)"
+       id="text36">(</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="24"
+       transform="translate(778.841 441)"
+       id="text37">V.paracholerae</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(946.395 441)"
+       id="text38">&amp;</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="24"
+       transform="translate(969.061 441)"
+       id="text39">V.</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="24"
+       transform="translate(996.615 441)"
+       id="text40">tarriae</text>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="400"
+       font-size="24"
+       transform="translate(1064.61 441)"
+       id="text41">)</text>
+    <path
+       d="M0 0 8.8 116.389"
+       stroke="#000000"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 411.8 254)"
+       id="path41" />
+    <path
+       d="M0 0 25.6 113.941"
+       stroke="#000000"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       transform="matrix(-1 0 0 1 782.6 256)"
+       id="path42" />
+    <g
+       id="g45">
+      <g
+         id="g44">
+        <g
+           id="g43">
+          <path
+             d="M740.213 141.042C740.213 140.49 739.765 140.042 739.213 140.042L718 140.042C717.448 140.042 717 140.49 717 141.042L717 162.256C717 162.808 717.448 163.256 718 163.256 718.552 163.256 719 162.808 719 162.256L719 143.718C719 143.712 719.005 143.708 719.01 143.708 719.012 143.708 719.014 143.709 719.016 143.71 740.842 159.194 745.286 179.6 745.146 194.041 745.112 204.191 743.101 214.236 739.223 223.616 739.011 224.126 739.252 224.711 739.762 224.923 739.883 224.974 740.014 225 740.146 225 740.55 225 740.914 224.757 741.069 224.384 745.046 214.767 747.11 204.466 747.146 194.059 747.291 179.134 742.701 158.045 720.146 142.059 720.142 142.056 720.141 142.049 720.144 142.045 720.146 142.043 720.148 142.041 720.151 142.041L739.213 142.041C739.765 142.041 740.212 141.594 740.213 141.042Z"
+             stroke="#000000"
+             stroke-width="2"
+             id="path43" />
+        </g>
+      </g>
+    </g>
+    <text
+       font-family="Arial,Arial_MSFontService,sans-serif"
+       font-weight="700"
+       font-size="24"
+       transform="translate(478.734 122)"
+       id="text45">800 clinical genomes</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+/*/
+
+!/data/
+!/scripts/
+!/Supplementary data/
+
+#temp files
+~$*
+
+# Duplicates of files in Supplementary data/
+/Table S*
+/Supplementary File S1.pdf
+/Fig S*
+
+#Others
+/Fig 2 International pattern_all_travel_v3.png
+/Fig 2 International pattern_all_travel_v3.svg
+/Fig 3 Non-O1 Gulf Coast.svg
+/Fig 3 Non-O1 Gulf Coast.png
+/Fig 5 US Lineage 10 Haiti HC-2 Lineage v2.svg
+/Fig 5 US Lineage 10 Haiti HC-2 Lineage v2.png
+/Supplementary data/Fig S7 tcpA_tree_v3.*
+/Supplementary data/Fig S5 GulfCoast_tree_v2.*
